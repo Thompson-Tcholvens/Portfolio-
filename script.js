@@ -52,20 +52,48 @@ if ("IntersectionObserver" in window && !reduceMotion) {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
 
-/* Project details disclosure. */
-const detailsButton = document.querySelector(".project-details-toggle");
-const projectDetails = document.querySelector("#dosyebiz-details");
+/* Expand project briefs using accessible disclosure controls. */
+document.querySelectorAll("[data-project-toggle]").forEach((button) => {
+  const targetId = button.getAttribute("aria-controls");
+  const target = targetId ? document.getElementById(targetId) : null;
+  if (!target) return;
 
-if (detailsButton && projectDetails) {
-  detailsButton.addEventListener("click", () => {
-    const isExpanded = detailsButton.getAttribute("aria-expanded") === "true";
-    detailsButton.setAttribute("aria-expanded", String(!isExpanded));
-    detailsButton.innerHTML = isExpanded
-      ? 'Project details <span aria-hidden="true">+</span>'
-      : 'Hide details <span aria-hidden="true">−</span>';
-    projectDetails.hidden = isExpanded;
+  button.addEventListener("click", () => {
+    const isExpanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!isExpanded));
+    button.innerHTML = isExpanded
+      ? 'View project brief <span aria-hidden="true">+</span>'
+      : 'Hide project brief <span aria-hidden="true">−</span>';
+    target.hidden = isExpanded;
   });
-}
+});
+
+/* Filter the project grid without navigating away from the page. */
+const projectFilterButtons = document.querySelectorAll("[data-project-filter]");
+const projectCards = document.querySelectorAll("[data-project-category]");
+const projectFilterStatus = document.querySelector("#project-filter-status");
+
+projectFilterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.projectFilter;
+    projectFilterButtons.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+
+    let visibleCount = 0;
+    projectCards.forEach((card) => {
+      const visible = selected === "all" || card.dataset.projectCategory === selected;
+      card.hidden = !visible;
+      if (visible) visibleCount += 1;
+    });
+
+    if (projectFilterStatus) {
+      projectFilterStatus.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "project" : "projects"}`;
+    }
+  });
+});
 
 /* Filter the skills list without removing content from the page. */
 const skillFilters = document.querySelectorAll("[data-skill-filter]");
@@ -186,14 +214,22 @@ function runCommand(rawCommand) {
 
   switch (command) {
     case "help":
-      appendTerminalLine("Available commands: about, projects, skills, contact, location, clear, help");
+      appendTerminalLine("Available commands: about, projects, dosyebiz, haiti-ai, ayiti-ht, skills, contact, location, clear, help");
       break;
     case "about":
       appendTerminalLine("THOMPSON Tcholvens — student developer based in Haiti. Learning through practical projects, programming, and software exploration.");
       break;
     case "projects":
-      appendTerminalLine("Featured project: DOSYEBIZ — a bilingual business-management web application in development.", "response");
-      appendTerminalLine("Source repository:", "response", "https://github.com/Thompson-Tcholvens/dosyebiz");
+      appendTerminalLine("Current work: DOSYEBIZ (business platform), HAITI AI (document-based AI research), and Ayiti HT (early language-model research).");
+      break;
+    case "dosyebiz":
+      appendTerminalLine("DOSYEBIZ — bilingual business-management product for Haiti. Currently in active development; public release is not being claimed.");
+      break;
+    case "haiti-ai":
+      appendTerminalLine("HAITI AI — an early research platform exploring source-grounded answers from Haitian documents, with Haitian Creole as the priority language.");
+      break;
+    case "ayiti-ht":
+      appendTerminalLine("Ayiti HT — an exploratory language-technology research track connected to the wider HAITI AI ambition. No trained model is being presented as complete.");
       break;
     case "skills":
       appendTerminalLine("Current toolkit: HTML, CSS, JavaScript, Python, SQL fundamentals, Git, GitHub, VS Code, and Linux fundamentals.");
