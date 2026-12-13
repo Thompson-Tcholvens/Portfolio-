@@ -4,17 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080b0d">
-  <meta name="description" content="THOMPSON Tcholvens is a student developer in Haiti building practical digital products and exploring software engineering.">
+  <meta name="description" content="Official portfolio of THOMPSON Tcholvens, a Haitian student developer building digital products including DOSYEBIZ and exploring HAITI AI, software engineering, and computer systems.">
   <meta name="author" content="THOMPSON Tcholvens">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="THOMPSON Tcholvens — Student Developer">
-  <meta property="og:description" content="Building practical digital products and exploring software engineering from Haiti.">
+  <meta property="og:description" content="Discover the projects, technical interests, and work in progress of THOMPSON Tcholvens, a student developer building from Haiti.">
   <meta property="og:site_name" content="THOMPSON Tcholvens">
+  <meta property="og:url" content="https://tcholvensthompson.netlify.app/">
+  <meta name="twitter:title" content="THOMPSON Tcholvens — Developer Portfolio">
+  <meta name="twitter:description" content="Projects, software development, AI research, and technical learning from Haiti.">
   <meta property="og:image" content="https://raw.githubusercontent.com/Thompson-Tcholvens/Portfolio-/main/assets/thompson-tcholvens.jpg">
   <meta property="og:image:alt" content="Portrait of THOMPSON Tcholvens">
   <meta name="twitter:card" content="summary_large_image">
-  <title>THOMPSON Tcholvens — Student Developer</title>
+  <title>THOMPSON Tcholvens | Developer Portfolio — Haiti</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +32,9 @@
       "name": "THOMPSON Tcholvens",
       "alternateName": "Tcholvens",
       "jobTitle": "Student Developer",
-      "description": "Student developer exploring software development, AI, and computer systems.",
+      "description": "Haitian student developer building digital products and exploring software engineering, AI, and computer systems.",
+      "nationality": {"@type": "Country", "name": "Haiti"},
+      "knowsAbout": ["Software development", "Python", "Web development", "Artificial intelligence", "Computer systems", "Cybersecurity fundamentals"],
       "image": "https://raw.githubusercontent.com/Thompson-Tcholvens/Portfolio-/main/assets/thompson-tcholvens.jpg",
       "sameAs": ["https://github.com/Thompson-Tcholvens"]
     }
@@ -102,7 +107,7 @@
         <div class="about-copy" data-reveal data-reveal-delay="100">
           <p class="large-copy">I learn by understanding, experimenting, and building.</p>
           <p>My current foundation includes web technologies, Python, SQL fundamentals, and the tools used to develop software. I enjoy breaking down technical problems and turning ideas into practical projects.</p>
-          <p>I'm focused on growing as a developer through consistent practice, real product work, and a deeper understanding of the systems behind the interface.</p>
+          <p>My work currently spans business software and early-stage AI research. Alongside product development, I am building my foundations in computer systems and cybersecurity.</p>
           <a class="inline-link" href="https://github.com/Thompson-Tcholvens" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -123,36 +128,75 @@
         <p>Not just concepts. A growing body of work, developed one step at a time.</p>
       </div>
 
-      <article class="project-card project-primary" data-reveal>
-        <div class="project-topline"><span>PROJECT 001 <i></i> WEB APPLICATION</span><span class="project-status"><b></b> IN DEVELOPMENT</span></div>
-        <div class="project-content">
-          <div class="project-identity">
-            <span class="project-symbol" aria-hidden="true">D<span>.</span></span>
-            <p class="project-label">BUSINESS MANAGEMENT</p>
-            <h3>DOSYEBIZ</h3>
-          </div>
-          <div class="project-description">
-            <p class="project-lead">A practical business-management platform designed with the Haitian market in mind.</p>
-            <p>DOSYEBIZ is being developed with French and Haitian Creole support. Its goal is to help people organize everyday business activities through a clear and accessible web experience.</p>
-            <div class="project-tags"><span>WEB APP</span><span>FR / HT</span><span>PRODUCT DEVELOPMENT</span></div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/Thompson-Tcholvens/dosyebiz" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
-              <button class="project-details-toggle" type="button" aria-expanded="false" aria-controls="dosyebiz-details">Project details <span aria-hidden="true">+</span></button>
+      <div class="project-filters" role="group" aria-label="Filter projects" data-reveal>
+        <button class="project-filter is-active" type="button" data-project-filter="all" aria-pressed="true">All projects <span>03</span></button>
+        <button class="project-filter" type="button" data-project-filter="product" aria-pressed="false">Digital products</button>
+        <button class="project-filter" type="button" data-project-filter="research" aria-pressed="false">AI &amp; research</button>
+      </div>
+      <p class="project-filter-status" id="project-filter-status" aria-live="polite">Showing 3 projects</p>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-project-category="product" data-watermark="DOSYEBIZ" data-reveal>
+          <div class="project-topline"><span>PROJECT 001 <i></i> WEB APPLICATION</span><span class="project-status"><b></b> IN DEVELOPMENT</span></div>
+          <div class="project-content">
+            <div class="project-identity"><span class="project-symbol" aria-hidden="true">D<span>.</span></span><p class="project-label">BUSINESS MANAGEMENT</p><h3>DOSYEBIZ</h3></div>
+            <div class="project-description">
+              <p class="project-lead">A business-management platform designed with the realities of the Haitian market in mind.</p>
+              <p>DOSYEBIZ aims to help independent entrepreneurs and small businesses organize daily activity, track income and expenses, manage clients, and prepare useful reports through a bilingual digital experience.</p>
+              <div class="project-tags"><span>WEB APP</span><span>FRENCH / KREYÒL</span><span>HAITI FIRST</span></div>
+              <div class="project-actions"><button class="project-details-toggle" type="button" data-project-toggle aria-expanded="false" aria-controls="dosyebiz-details">View project brief <span aria-hidden="true">+</span></button></div>
             </div>
           </div>
-        </div>
-        <div class="project-details" id="dosyebiz-details" hidden>
-          <div><span>01 / FORMAT</span><p>Web application first, with mobile expansion considered for a later stage.</p></div>
-          <div><span>02 / LANGUAGES</span><p>French and Haitian Creole, serving the initial Haitian market.</p></div>
-          <div><span>03 / STATUS</span><p>Active development. Features and scope continue to evolve.</p></div>
-        </div>
-        <div class="project-bottomline"><span>HAITI <span class="bottomline-dot">•</span> DIGITAL PRODUCT</span><span>01 — CURRENT FOCUS</span></div>
-      </article>
+          <div class="project-details" id="dosyebiz-details" hidden>
+            <div><span>01 / AUDIENCE</span><p>Independent entrepreneurs and small businesses, with both personal and business account experiences.</p></div>
+            <div><span>02 / LANGUAGES</span><p>French and Haitian Creole, with Haiti as the first target market.</p></div>
+            <div><span>03 / STATUS</span><p>Active product development. Features and scope continue to evolve.</p></div>
+          </div>
+          <div class="project-bottomline"><span>HAITI <span class="bottomline-dot">•</span> DIGITAL PRODUCT</span><span>01 / 03</span></div>
+        </article>
+
+        <article class="project-card" data-project-category="research" data-watermark="HAITI AI" data-reveal>
+          <div class="project-topline"><span>PROJECT 002 <i></i> AI PLATFORM</span><span class="project-status"><b></b> ALPHA RESEARCH</span></div>
+          <div class="project-content">
+            <div class="project-identity"><span class="project-symbol" aria-hidden="true">H<span>.</span></span><p class="project-label">HAITIAN AI INITIATIVE</p><h3>HAITI AI</h3></div>
+            <div class="project-description">
+              <p class="project-lead">An early-stage effort to make reliable knowledge more accessible, with Haitian Creole at the center.</p>
+              <p>The Alpha direction explores answers grounded in a curated collection of Haitian documents, with sources that readers can inspect and verify. The long-term ambition is to build stronger local AI capabilities.</p>
+              <div class="project-tags"><span>AI RESEARCH</span><span>HAITIAN CREOLE</span><span>SOURCE-BASED ANSWERS</span></div>
+              <div class="project-actions"><button class="project-details-toggle" type="button" data-project-toggle aria-expanded="false" aria-controls="haitiai-details">View project brief <span aria-hidden="true">+</span></button></div>
+            </div>
+          </div>
+          <div class="project-details" id="haitiai-details" hidden>
+            <div><span>01 / ALPHA 0.1</span><p>A document-based research application that synthesizes responses from selected source texts.</p></div>
+            <div><span>02 / PRIORITY</span><p>Haitian Creole first, followed by French and English, with Spanish as a later ambition.</p></div>
+            <div><span>03 / STATUS</span><p>Early research and prototype work. This is not presented as a finished public AI service.</p></div>
+          </div>
+          <div class="project-bottomline"><span>HAITI <span class="bottomline-dot">•</span> AI RESEARCH</span><span>02 / 03</span></div>
+        </article>
+
+        <article class="project-card project-card-wide" data-project-category="research" data-watermark="AYITI HT" data-reveal>
+          <div class="project-topline"><span>RESEARCH TRACK <i></i> LANGUAGE MODEL EXPLORATION</span><span class="project-status"><b></b> EXPLORATORY</span></div>
+          <div class="project-content">
+            <div class="project-identity"><span class="project-symbol" aria-hidden="true">A<span>.</span></span><p class="project-label">CONNECTED TO HAITI AI</p><h3>AYITI HT</h3></div>
+            <div class="project-description">
+              <p class="project-lead">A longer-term exploration into language technology centered on Haitian Creole.</p>
+              <p>Ayiti HT is a research direction for experimenting with the foundations of a language model. It remains exploratory: no trained model or production-ready system is being claimed.</p>
+              <div class="project-tags"><span>LANGUAGE TECHNOLOGY</span><span>MODEL RESEARCH</span><span>EARLY STAGE</span></div>
+              <div class="project-actions"><button class="project-details-toggle" type="button" data-project-toggle aria-expanded="false" aria-controls="ayitiht-details">View research brief <span aria-hidden="true">+</span></button></div>
+            </div>
+          </div>
+          <div class="project-details" id="ayitiht-details" hidden>
+            <div><span>01 / PURPOSE</span><p>Explore what it takes to build language technology that better represents Haitian Creole.</p></div>
+            <div><span>02 / APPROACH</span><p>Begin with learning, data research, and small controlled experiments.</p></div>
+            <div><span>03 / STATUS</span><p>Research concept connected to the wider HAITI AI ambition.</p></div>
+          </div>
+          <div class="project-bottomline"><span>HAITIAN CREOLE <span class="bottomline-dot">•</span> RESEARCH</span><span>03 / 03</span></div>
+        </article>
+      </div>
 
       <div class="next-project" data-reveal>
         <span class="next-project-mark">+</span>
-        <div><p class="project-label">NEXT CHAPTER</p><h3>More work is taking shape.</h3><p>New projects will appear here as they become ready to share.</p></div>
-        <span class="next-project-index">002 — ∞</span>
+        <div><p class="project-label">NEXT CHAPTER</p><h3>The portfolio grows with the work.</h3><p>New projects and milestones will be added as they are ready to share.</p></div>
+        <span class="next-project-index">004 — ∞</span>
       </div>
     </section>
 
@@ -181,6 +225,7 @@
             <div class="skill-row" data-skill="tools"><span class="skill-number">04</span><div><h3>VS Code <span>/</span> Linux</h3><p>Development environment and system basics</p></div><span class="skill-category">TOOLS</span></div>
             <div class="skill-row" data-skill="focus"><span class="skill-number">05</span><div><h3>Software engineering</h3><p>Building reliable, useful digital products</p></div><span class="skill-category">FOCUS</span></div>
             <div class="skill-row" data-skill="focus"><span class="skill-number">06</span><div><h3>AI <span>/</span> Computer systems</h3><p>Exploration and continued learning</p></div><span class="skill-category">FOCUS</span></div>
+            <div class="skill-row" data-skill="focus"><span class="skill-number">07</span><div><h3>Cybersecurity foundations</h3><p>Learning about systems, networks, and security</p></div><span class="skill-category">FOCUS</span></div>
           </div>
           <p class="filter-status" id="filter-status" aria-live="polite">Showing all areas</p>
         </div>
