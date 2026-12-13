@@ -321,7 +321,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
   .stage-photo-frame { width: 220px; height: 305px; }
   .orbit-a { width: 290px; height: 290px; }
   .orbit-b { width: 350px; height: 350px; }
-  .chip-code { top: 65px; right: -2px; font-size: 7px; }
+  .chip-code { top: 0; right: 0; font-size: 7px; }
   .chip-stack { left: -2px; bottom: 52px; gap: 6px; font-size: 7px; }
   .coordinate-top { top: 12px; }
   .coordinate-bottom { bottom: 5px; }
