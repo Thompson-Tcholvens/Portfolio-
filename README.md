@@ -1,19 +1,28 @@
 # THOMPSON Tcholvens — Portfolio
 
-A personal portfolio presenting my profile, selected work, technical toolkit, and contact information.
+Personal developer portfolio presenting current projects, technical interests, and ways to connect.
+
+## Featured work
+
+- **DOSYEBIZ** — A bilingual business-management product in active development, designed with the Haitian market in mind.
+- **HAITI AI** — An early-stage AI research platform exploring answers grounded in a curated collection of Haitian documents, with Haitian Creole as the priority.
+- **Ayiti HT** — An exploratory language-technology research track connected to the wider HAITI AI ambition. No trained model is presented as complete.
+
+Project descriptions are intentionally transparent about their current stage. Development repositories are not public.
 
 ## Features
 
 - Responsive layout for desktop and mobile
+- Filterable project showcase with expandable project briefs
 - Interactive command terminal (open with **Ctrl + K**)
-- Filterable skills section
-- Expandable project details
-- Lightweight animated background with reduced-motion support
-- Accessible navigation and keyboard controls
+- Filterable technical skills section
+- Animated ambient background with reduced-motion support
+- Accessible navigation, keyboard controls, and status announcements
+- Search metadata, structured profile data, robots rules, and XML sitemap
 
 ## Built with
 
-HTML, CSS, and vanilla JavaScript. No framework or build step is required.
+HTML, CSS, and vanilla JavaScript. No framework, build command, or runtime dependency is required.
 
 ## Run locally
 
@@ -29,4 +38,8 @@ Then visit `http://localhost:8000`.
 
 Import this GitHub repository into Netlify. The included `netlify.toml` sets the publish directory to the repository root. No build command is required.
 
-Connect a custom domain from the Netlify site settings after the first deployment.
+The current public deployment is:
+
+https://tcholvensthompson.netlify.app/
+
+A custom domain can be connected from the Netlify site settings. When the domain changes, update the Open Graph URL, robots sitemap URL, and sitemap location to match the final domain.
