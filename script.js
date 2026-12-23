@@ -118,7 +118,7 @@ skillFilters.forEach((button) => {
 
     if (filterStatus) {
       const label = selected === "all" ? "tous les domaines" : button.textContent.trim().toLowerCase();
-      filterStatus.textContent = `Affichage de ${visibleCount} éléments dans ${label}`;
+      filterStatus.textContent = `Affichage de ${visibleCount} ${visibleCount === 1 ? "élément" : "éléments"} dans ${label}`;
     }
   });
 });
@@ -196,7 +196,7 @@ function appendTerminalLine(text, kind = "response", linkUrl = "") {
     link.href = linkUrl;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    link.textContent = "Open link ↗";
+    link.textContent = "Ouvrir le lien ↗";
     line.append(link);
   } else {
     line.textContent = text;
