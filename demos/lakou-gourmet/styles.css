@@ -340,3 +340,6 @@ h1 em, h2 em, h3 em { color: var(--terra-dark); font-weight: 500; }
   .dish-art > img { min-height: 112px; }
   .photo-credits { width: calc(100% - 42px); }
 }
+
+.hero-art .art-orbit, .hero-art .art-star { display: none; }
+.story-deco { display: none; }
