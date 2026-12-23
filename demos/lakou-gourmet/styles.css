@@ -267,3 +267,76 @@ h1 em, h2 em, h3 em { color: var(--terra-dark); font-weight: 500; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Real food photography replaces the decorative plate illustrations. */
+.hero-art::before { display: none; }
+.hero-plate { display: none; }
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(100%, 570px);
+  aspect-ratio: 1.28 / 1;
+  object-fit: cover;
+  border: 12px solid #f8f5ed;
+  box-shadow: 0 24px 55px rgba(30,48,37,.18);
+  transform: rotate(-3deg);
+}
+.art-orbit { pointer-events: none; }
+.story-card.story-photo {
+  min-height: 420px;
+  display: block;
+  padding: 0;
+  background: #d5c4a3;
+}
+.story-photo img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+.story-photo-caption {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  padding: 10px 13px;
+  background: rgba(16,46,38,.88);
+  color: #f7f0e3;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .17em;
+}
+.story-photo::before, .story-photo::after { display: none; }
+.dish-art {
+  padding: 0;
+  background: #ddd5c7;
+}
+.dish-art::before, .dish-art::after, .dish-plate { display: none; }
+.dish-art > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 174px;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+.menu-card:hover .dish-art > img { transform: scale(1.045); }
+.dish-tag { z-index: 2; }
+.photo-credits {
+  width: min(var(--content), calc(100% - 11vw));
+  margin: 0 auto;
+  padding: 17px 0 20px;
+  border-top: 1px solid var(--line);
+  color: #81877d;
+  font-size: 8px;
+  line-height: 1.9;
+}
+.photo-credits a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .hero-art::before { display: none; }
+  .hero-photo { width: 100%; aspect-ratio: 1.18 / 1; border-width: 8px; }
+  .story-card.story-photo { min-height: 330px; }
+  .story-photo img { height: 330px; }
+  .dish-art > img { min-height: 112px; }
+  .photo-credits { width: calc(100% - 42px); }
+}
