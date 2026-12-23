@@ -6,7 +6,7 @@ const navigation = document.querySelector("#primary-nav");
 function closeNavigation() {
   if (!menuButton || !navigation) return;
   menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "Open navigation");
+  menuButton.setAttribute("aria-label", "Ouvrir la navigation");
   navigation.classList.remove("is-open");
 }
 
@@ -14,7 +14,7 @@ if (menuButton && navigation) {
   menuButton.addEventListener("click", () => {
     const isOpen = menuButton.getAttribute("aria-expanded") === "true";
     menuButton.setAttribute("aria-expanded", String(!isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Open navigation" : "Close navigation");
+    menuButton.setAttribute("aria-label", isOpen ? "Ouvrir la navigation" : "Fermer la navigation");
     navigation.classList.toggle("is-open", !isOpen);
   });
 
@@ -62,8 +62,8 @@ document.querySelectorAll("[data-project-toggle]").forEach((button) => {
     const isExpanded = button.getAttribute("aria-expanded") === "true";
     button.setAttribute("aria-expanded", String(!isExpanded));
     button.innerHTML = isExpanded
-      ? 'View project brief <span aria-hidden="true">+</span>'
-      : 'Hide project brief <span aria-hidden="true">−</span>';
+      ? 'Voir la présentation du projet <span aria-hidden="true">+</span>'
+      : 'Masquer la présentation du projet <span aria-hidden="true">−</span>';
     target.hidden = isExpanded;
   });
 });
@@ -90,7 +90,7 @@ projectFilterButtons.forEach((button) => {
     });
 
     if (projectFilterStatus) {
-      projectFilterStatus.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "project" : "projects"}`;
+      projectFilterStatus.textContent = `Affichage de ${visibleCount} ${visibleCount === 1 ? "projet" : "projets"}`;
     }
   });
 });
@@ -117,8 +117,8 @@ skillFilters.forEach((button) => {
     });
 
     if (filterStatus) {
-      const label = selected === "all" ? "all areas" : button.textContent.trim().toLowerCase();
-      filterStatus.textContent = `Showing ${visibleCount} items in ${label}`;
+      const label = selected === "all" ? "tous les domaines" : button.textContent.trim().toLowerCase();
+      filterStatus.textContent = `Affichage de ${visibleCount} éléments dans ${label}`;
     }
   });
 });
@@ -144,14 +144,14 @@ if (copyButton) {
 
     try {
       if (!navigator.clipboard || !window.isSecureContext) {
-        throw new Error("Clipboard access is unavailable");
+        throw new Error("L’accès au presse-papiers est indisponible");
       }
       await navigator.clipboard.writeText(email);
-      if (copyFeedback) copyFeedback.textContent = "Email address copied.";
-      showToast("EMAIL ADDRESS COPIED");
+      if (copyFeedback) copyFeedback.textContent = "Adresse e-mail copiée.";
+      showToast("ADRESSE E-MAIL COPIÉE");
     } catch {
-      if (copyFeedback) copyFeedback.textContent = "Use the email link above to get in touch.";
-      showToast("USE THE EMAIL LINK ABOVE");
+      if (copyFeedback) copyFeedback.textContent = "Utilisez le lien e-mail ci-dessus pour prendre contact.";
+      showToast("UTILISEZ LE LIEN E-MAIL CI-DESSUS");
     }
   });
 }
@@ -210,41 +210,41 @@ function runCommand(rawCommand) {
   const command = rawCommand.trim().toLowerCase();
   if (!command) return;
 
-  appendTerminalLine(`visitor@tcholvens:~$ ${rawCommand.trim()}`, "command");
+  appendTerminalLine(`visiteur@tcholvens:~$ ${rawCommand.trim()}`, "command");
 
   switch (command) {
     case "help":
-      appendTerminalLine("Available commands: about, projects, dosyebiz, haiti-ai, ayiti-ht, skills, contact, location, clear, help");
+      appendTerminalLine("Commandes disponibles : about, projects, dosyebiz, haiti-ai, ayiti-ht, skills, contact, location, clear, help");
       break;
     case "about":
-      appendTerminalLine("THOMPSON Tcholvens — student developer based in Haiti. Learning through practical projects, programming, and software exploration.");
+      appendTerminalLine("THOMPSON Tcholvens — étudiant développeur basé en Haïti. Il apprend grâce à des projets concrets, à la programmation et à l’exploration logicielle.");
       break;
     case "projects":
-      appendTerminalLine("Current work: DOSYEBIZ (business platform), HAITI AI (document-based AI research), and Ayiti HT (early language-model research).");
+      appendTerminalLine("Projets actuels : DOSYEBIZ (plateforme de gestion), HAITI AI (recherche en IA fondée sur des documents) et Ayiti HT (recherche préliminaire sur les modèles de langue).");
       break;
     case "dosyebiz":
-      appendTerminalLine("DOSYEBIZ — bilingual business-management product for Haiti. Currently in active development; public release is not being claimed.");
+      appendTerminalLine("DOSYEBIZ — solution bilingue de gestion destinée à Haïti. Le développement est en cours ; aucune mise à disposition publique n’est annoncée.");
       break;
     case "haiti-ai":
-      appendTerminalLine("HAITI AI — an early research platform exploring source-grounded answers from Haitian documents, with Haitian Creole as the priority language.");
+      appendTerminalLine("HAITI AI — plateforme de recherche à ses débuts, qui explore des réponses fondées sur des documents haïtiens, avec le créole haïtien comme langue prioritaire.");
       break;
     case "ayiti-ht":
-      appendTerminalLine("Ayiti HT — an exploratory language-technology research track connected to the wider HAITI AI ambition. No trained model is being presented as complete.");
+      appendTerminalLine("Ayiti HT — axe de recherche exploratoire en technologies linguistiques, lié à l’ambition plus large de HAITI AI. Aucun modèle entraîné n’est présenté comme achevé.");
       break;
     case "skills":
-      appendTerminalLine("Current toolkit: HTML, CSS, JavaScript, Python, SQL fundamentals, Git, GitHub, VS Code, and Linux fundamentals.");
+      appendTerminalLine("Compétences actuelles : HTML, CSS, JavaScript, Python, fondamentaux de SQL, Git, GitHub, VS Code et bases de Linux.");
       break;
     case "contact":
-      appendTerminalLine("Professional contact: tcholvensdevs@gmail.com", "response", "mailto:tcholvensdevs@gmail.com");
+      appendTerminalLine("Contact professionnel : tcholvensdevs@gmail.com", "response", "mailto:tcholvensdevs@gmail.com");
       break;
     case "location":
-      appendTerminalLine("Based in Haiti. Building, learning, and exploring technology.");
+      appendTerminalLine("Basé en Haïti. Créer, apprendre et explorer les technologies.");
       break;
     case "clear":
       if (terminalOutput) terminalOutput.replaceChildren();
       break;
     default:
-      appendTerminalLine(`Command not found: ${command}. Type "help" to see available commands.`);
+      appendTerminalLine(`Commande introuvable : ${command}. Saisissez « help » pour afficher les commandes disponibles.`);
   }
 }
 
