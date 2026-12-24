@@ -1,0 +1,122 @@
+/* Vitrin Lakay service page */
+.vitrin-page { --vitrin-accent: #c5f477; }
+.vitrin-page .site-header { z-index: 12; }
+.vitrin-nav { display:flex; align-items:center; gap:clamp(16px,2.5vw,34px); }
+.vitrin-nav a { color:var(--muted); font-size:10px; transition:color .2s; }
+.vitrin-nav a:hover { color:var(--accent); }
+.vitrin-nav-cta { min-height:40px; padding:0 15px; font-size:9px; }
+.vitrin-hero { min-height:690px; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:50px; padding-top:110px; padding-bottom:100px; }
+.vitrin-hero h1 { max-width:680px; margin:28px 0 22px; font-size:clamp(48px,6vw,78px); line-height:1.06; letter-spacing:-.075em; }
+.vitrin-lead { max-width:510px; color:var(--muted); font-size:15px; line-height:1.9; }
+.vitrin-proof { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:40px; color:#85918b; font:8px var(--mono); letter-spacing:.08em; }
+.vitrin-proof .meta-line { width:22px; height:1px; background:var(--line-strong); }
+.vitrin-hero-art { min-height:440px; position:relative; display:grid; place-items:center; }
+.browser-card { width:min(100%,470px); padding:9px; border:1px solid #35413b; border-radius:10px; background:#111817; box-shadow:0 35px 90px #0008; transform:rotate(-3deg); }
+.browser-bar { height:25px; display:flex; align-items:center; gap:5px; padding:0 7px 8px; color:#829087; }
+.browser-bar span { width:6px; height:6px; border-radius:50%; background:#5b675f; }
+.browser-bar i { margin-left:12px; font:7px var(--mono); font-style:normal; }
+.restaurant-preview { min-height:300px; position:relative; overflow:hidden; padding:34px; background:radial-gradient(ellipse at 80% 80%,#78613a 0,transparent 38%),linear-gradient(135deg,#25382c,#111b17 70%); }
+.preview-kicker { color:#d1c9a9; font:8px var(--mono); letter-spacing:.15em; }
+.preview-title { margin-top:35px; color:#f6efdf; font-size:68px; font-weight:800; line-height:.82; letter-spacing:-.09em; }
+.preview-title em { color:var(--accent); font-style:normal; }
+.restaurant-preview > p { color:#d3d0c1; font-size:11px; }
+.preview-button { display:inline-block; margin-top:15px; padding:10px 13px; border:1px solid #d5e1c3; color:#f1f2e9; font:8px var(--mono); }
+.preview-food { position:absolute; right:24px; bottom:22px; display:flex; gap:5px; }
+.preview-food span { display:grid; place-items:center; width:43px; height:43px; border:1px solid #ffffff40; border-radius:50%; background:#c59b5a55; color:#fff0d6; font:11px var(--mono); }
+.phone-card { position:absolute; right:-2px; bottom:12px; width:142px; padding:7px; border:1px solid #67736b; border-radius:20px; background:#080c0a; box-shadow:0 20px 50px #000b; transform:rotate(6deg); }
+.phone-speaker { width:35px; height:4px; margin:2px auto 7px; border-radius:5px; background:#47534a; }
+.phone-screen { min-height:230px; padding:12px 9px; border-radius:13px; background:linear-gradient(155deg,#314333,#131c17); }
+.phone-brand { color:#d5edbd; font:8px var(--mono); }
+.phone-food { height:75px; margin:13px 0; border-radius:5px; background:radial-gradient(circle at 52% 48%,#d5aa68 0 18%,#7e4d2d 19% 31%,#34432a 32% 46%,transparent 47%),linear-gradient(135deg,#5a3927,#1b271d); }
+.phone-screen strong { display:block; color:#fff1d9; font-size:16px; line-height:1.15; }
+.phone-screen small { display:block; margin-top:9px; color:#b7c4b1; font:6px var(--mono); }
+.phone-cta { margin-top:13px; padding:7px 4px; background:var(--accent); color:#182012; text-align:center; font:7px var(--mono); }
+.art-caption { position:absolute; bottom:-5px; left:5%; color:#69776e; font:7px var(--mono); letter-spacing:.1em; }
+.vitrin-section { padding-top:75px; padding-bottom:100px; }
+.vitrin-section-heading { display:flex; align-items:end; justify-content:space-between; gap:35px; margin:48px 0 40px; }
+.vitrin-section-heading h2,.example-layout h2 { max-width:650px; margin:0; font-size:clamp(38px,5vw,62px); line-height:1.08; letter-spacing:-.07em; }
+.vitrin-section-heading > p,.example-layout > div:first-child > p { max-width:340px; color:var(--muted); font-size:12px; line-height:1.9; }
+.vitrin-service-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); }
+.vitrin-service-grid article { min-height:190px; padding:25px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+.service-index,.process-grid > div > span { color:var(--accent); font:9px var(--mono); }
+.vitrin-service-grid h3,.process-grid h3 { margin:22px 0 8px; font-size:15px; letter-spacing:-.03em; }
+.vitrin-service-grid p,.process-grid p { max-width:290px; margin:0; color:var(--muted); font-size:11px; line-height:1.9; }
+.vitrin-example { border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.example-layout { display:grid; grid-template-columns:1.1fr .9fr; gap:90px; align-items:center; padding:55px 0; }
+.example-layout > div:first-child > p { margin:22px 0; }
+.example-details { border-top:1px solid var(--line); }
+.example-details > div { display:flex; flex-direction:column; gap:9px; padding:20px 0; border-bottom:1px solid var(--line); }
+.example-details span { color:var(--accent); font:8px var(--mono); }
+.example-details b { color:#e2e9e1; font-size:12px; }
+.pricing-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; align-items:stretch; }
+.price-card { display:flex; flex-direction:column; padding:27px 24px; border:1px solid var(--line-strong); background:#0e1414; }
+.price-featured { border-color:#9abf65; background:linear-gradient(160deg,#19231a,#0e1414 70%); }
+.price-label { min-height:28px; color:#a2b28e; font:8px var(--mono); letter-spacing:.08em; }
+.price-card h3 { margin:16px 0 0; font-size:22px; }
+.price-amount { margin:9px 0; color:var(--accent); font-size:43px; font-weight:800; letter-spacing:-.07em; }
+.price-amount small { font-size:11px; font-weight:500; letter-spacing:0; }
+.price-description { min-height:52px; color:var(--muted); font-size:11px; line-height:1.8; }
+.price-card ul { flex:1; margin:20px 0 28px; padding:0; list-style:none; }
+.price-card li { padding:9px 0; border-bottom:1px solid var(--line); color:#c6d0c7; font-size:10px; }
+.price-card li::before { content:"✓"; margin-right:9px; color:var(--accent); }
+.price-card .button { justify-content:center; width:100%; min-height:43px; font-size:9px; }
+.price-note,.pricing-disclaimer { color:#89968e; font-size:9px; line-height:1.8; }
+.price-note { margin:17px 0 0; }
+.pricing-disclaimer { margin-top:18px; }
+.vitrin-process { border-top:1px solid var(--line); }
+.process-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; margin-top:55px; }
+.process-grid > div { padding-top:18px; border-top:1px solid var(--line-strong); }
+.process-grid h3 { margin-top:18px; }
+.process-note { margin-top:30px; color:#8b9990; font-size:10px; }
+.vitrin-contact { display:grid; grid-template-columns:1.1fr .9fr; gap:70px; align-items:center; padding-top:80px; padding-bottom:110px; border-top:1px solid var(--line); }
+.vitrin-contact h2 { margin:25px 0; font-size:clamp(48px,6vw,76px); line-height:1.05; letter-spacing:-.07em; }
+.vitrin-contact > div:first-child > p:last-child { max-width:450px; color:var(--muted); font-size:12px; line-height:1.9; }
+.vitrin-contact-card { padding:30px; border:1px solid var(--line-strong); background:var(--panel); }
+.vitrin-contact-card .contact-email { display:block; margin:14px 0; font-size:clamp(15px,2vw,21px); }
+.vitrin-contact-card > p { color:var(--muted); font-size:10px; line-height:1.8; }
+.vitrin-contact-card .button { margin-top:15px; }
+@media(max-width:900px) {
+  .vitrin-hero { grid-template-columns:1fr; gap:20px; padding-top:130px; }
+  .vitrin-hero-copy { max-width:700px; }
+  .vitrin-hero-art { width:min(100%,600px); margin-inline:auto; }
+  .vitrin-nav { gap:13px; }
+  .vitrin-nav a { font-size:9px; }
+  .pricing-grid { grid-template-columns:1fr 1fr; }
+  .price-maintenance { grid-column:1/-1; }
+  .price-maintenance .price-description { min-height:0; }
+}
+@media(max-width:640px) {
+  .vitrin-page .site-header { width:calc(100% - 32px); }
+  .vitrin-nav { display:none; }
+  .vitrin-nav-cta { min-height:36px; padding:0 10px; font-size:8px; }
+  .vitrin-hero { width:calc(100% - 36px); min-height:0; padding-top:125px; padding-bottom:65px; }
+  .vitrin-hero h1 { font-size:clamp(43px,12vw,62px); }
+  .vitrin-lead { font-size:13px; }
+  .vitrin-hero-art { min-height:340px; transform:scale(.94); transform-origin:top center; }
+  .browser-card { width:95%; }
+  .restaurant-preview { min-height:240px; padding:25px; }
+  .preview-title { font-size:54px; }
+  .phone-card { right:-4px; width:120px; }
+  .phone-screen { min-height:205px; }
+  .phone-food { height:60px; }
+  .art-caption { bottom:-12px; font-size:6px; }
+  .vitrin-section { padding-top:55px; padding-bottom:65px; }
+  .vitrin-section-heading,.example-layout { display:block; margin-top:35px; }
+  .vitrin-section-heading > p { margin-top:18px; }
+  .vitrin-service-grid { grid-template-columns:1fr 1fr; }
+  .vitrin-service-grid article { min-height:180px; padding:17px; }
+  .vitrin-service-grid h3 { font-size:13px; }
+  .vitrin-service-grid p { font-size:10px; }
+  .example-layout { padding:35px 0; }
+  .example-details { margin-top:35px; }
+  .pricing-grid { grid-template-columns:1fr; }
+  .price-maintenance { grid-column:auto; }
+  .price-description { min-height:0; }
+  .process-grid { grid-template-columns:1fr 1fr; gap:28px 17px; margin-top:35px; }
+  .vitrin-contact { grid-template-columns:1fr; gap:30px; padding-top:60px; padding-bottom:75px; }
+  .vitrin-contact-card { padding:22px; }
+  .vitrin-proof { gap:8px; font-size:7px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .vitrin-page * { scroll-behavior:auto !important; transition:none !important; }
+}
